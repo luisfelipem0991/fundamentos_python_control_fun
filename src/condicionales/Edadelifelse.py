@@ -1,0 +1,29 @@
+# Se crea una variable 'edad' con el valor 16
+edad = 16
+
+# Se crea una variable 'permiso_padres' con valor True
+# True indica que sí tiene autorización de los padres
+permiso_padres = True
+
+# Primer condicional: verifica si es mayor o igual a 18
+if edad >= 18:
+    # Si es mayor de edad, puede obtener la licencia sin condiciones
+    print('Puedes obtener la licencia de conducir.')
+
+# Si no es mayor de edad
+else:
+    # Segundo condicional: verifica si tiene al menos 16 años
+    if edad >= 16:
+        
+        # Tercer condicional: verifica si tiene permiso de los padres
+        if permiso_padres:
+            # Si tiene permiso, puede obtener la licencia con autorización
+            print('Puedes obtener la licencia con permiso de tus padres.')
+        else:
+            # Si no tiene permiso, no puede obtenerla
+            print('Necesitas el permiso de tus padres para obtener la licencia.')
+    
+    # Si es menor de 16 años
+    else:
+        # Es demasiado joven para conducir
+        print('Eres demasiado joven para conducir.')
